@@ -1,22 +1,27 @@
 {
-  "version": "0.2.37",
+  "version": "0.2.38",
   "published": "2026-12-01",
-  "notes": "新增中英文界面（可跟随系统）、德国键盘布局、Caps Lock 提示、麻将音色、鼠标侧键；重启后位置更准；修复切换语言卡死",
+  "notes": "新增现实镜像、定时自动换班、单屏/双屏独立记忆位置、直播纯色背景（绿幕抠图）与 Windows 7 专用离线版；减少动态效果不再隐藏换班动画",
   "assets": {
     "macos-arm64": {
-      "file": "Clack-Clack-0.2.37-macOS-arm64.dmg",
-      "sha256": "1c10fabe06737ec7e99fb39ebf76cc1f97e050b4d1638456a4e8f4d8ce6a601a",
-      "size": 3421484
+      "file": "Clack-Clack-0.2.38-macOS-arm64.dmg",
+      "sha256": "98609433c2114c25006dc67c030212502c4f4e44d7f844ac4515899f43d041f0",
+      "size": 3444024
     },
     "macos-intel": {
-      "file": "Clack-Clack-0.2.37-macOS-intel.dmg",
-      "sha256": "634a9df4caea89b237628c2cb7cf75733b965e01d57583baf6854b34ac0227aa",
-      "size": 3711395
+      "file": "Clack-Clack-0.2.38-macOS-intel.dmg",
+      "sha256": "521a3c9c6c1bb0aa99b5e9e3ff5d03fc0bbbe01381851b5c9276383c77524cce",
+      "size": 3732105
     },
     "windows-x64": {
-      "file": "Clack-Clack-0.2.37-Windows-x64-setup.exe",
-      "sha256": "090c5967ccc4fc573eea0378e64e99ffe87d3762d63e1e88c34a7b7dad0c05ce",
-      "size": 2647485
+      "file": "Clack-Clack-0.2.38-Windows-x64-setup.exe",
+      "sha256": "64f8cac6b1101efa76b0751c2cd8dff8bf9f0e73d996d75ceb1601dceb8da856",
+      "size": 2665484
+    },
+    "windows7-x64": {
+      "file": "Clack-Clack-0.2.38-Windows7-x64-setup.exe",
+      "sha256": "ad82bc60f873d6291ed76968cf51cea1a6d2790e8652484095a1f187b6c1a057",
+      "size": 156672105
     }
   }
 }
