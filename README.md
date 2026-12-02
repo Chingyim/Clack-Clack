@@ -21,24 +21,26 @@ Clack Clack 的桌宠创作灵感来自抖音博主「米粒」的作品《有�
 
 ## 下载与安装
 
-打开本仓库的 **Releases**，在版本页的 **Assets** 中按电脑型号选择安装包。
+打开本仓库的 **Releases**，在最新版本（`v0.2.38`）的 **Assets** 中按电脑型号选择安装包。
 
-> 国内访问 GitHub 不稳定时，可用 Gitee 镜像：[gitee.com/chingyim/clack-clack](https://gitee.com/chingyim/clack-clack)，安装包相同。
+> 国内访问 GitHub 不稳定时，可用 Gitee 镜像：[gitee.com/chingyim/clack-clack](https://gitee.com/chingyim/clack-clack)（提供 macOS 与 Win10/11 安装包；Win7 离线版体积较大，请在 [GitHub Releases](https://github.com/Chingyim/Clack-Clack/releases) 下载）。
 
-| 电脑                                 | 下载文件                         | 首次使用                                                 |
-| ---------------------------------- | ---------------------------- | ---------------------------------------------------- |
-| Apple 芯片 Mac（M 系列，macOS 12 或更新）    | 以 `macOS-arm64.dmg` 结尾       | 打开磁盘映像，把 Clack Clack 拖入「应用程序」，再从那里启动。                |
-| Windows 10 / 11，Intel 或 AMD 64 位电脑 | 以 `Windows-x64-setup.exe` 结尾 | 运行安装向导，从开始菜单启动。首次使用可能需要联网安装 Microsoft Edge WebView2。 |
+| 电脑 | 下载文件 | 首次使用 |
+| --- | --- | --- |
+| Apple 芯片 Mac（M 系列，macOS 12 或更新） | 以 `macOS-arm64.dmg` 结尾 | 打开磁盘映像，把 Clack Clack 拖入「应用程序」，再从那里启动。 |
+| Intel 芯片 Mac（macOS 12 或更新） | 以 `macOS-intel.dmg` 结尾 | 打开磁盘映像，把 Clack Clack 拖入「应用程序」，再从那里启动。 |
+| Windows 10 / 11（64 位） | 以 `Windows-x64-setup.exe` 结尾 | 运行安装向导，从开始菜单启动。缺少 Microsoft Edge WebView2 时安装程序会尝试联网补齐。 |
+| Windows 7 SP1（64 位） | 以 `Windows7-x64-setup.exe` 结尾 | 独立离线安装包，已内置 WebView2 运行时与系统兼容支持，直接运行安装向导即可（约 149 MB，请在 GitHub 下载）。 |
 
-`arm64` 表示这个 Mac 安装包里的应用是为 Apple 芯片编译的。点苹果菜单  →「关于本机」，如果「芯片」一栏显示 Apple M 系列，就选这个 DMG；如果「处理器」一栏显示 Intel，则需要 Intel 或通用版，当前发布仅提供 Apple 芯片版。
+点苹果菜单  →「关于本机」可查看 Mac 芯片类型：显示 Apple M 系列选 `macOS-arm64.dmg`，显示 Intel 处理器选 `macOS-intel.dmg`。
 
-当前 Mac 版使用本地证书签名，尚无 Apple 公证，首次打开可能被系统拦截。Windows 安装包尚未签名，系统可能提示发布者未知。Windows 版已完成安装包内容校验，真实设备上的键鼠同步仍待验证。
+当前安装包未使用 Apple 公证与 Windows 商业代码签名，首次打开可能被系统安全提示拦截：macOS 请到「系统设置 → 隐私与安全性」点击「仍要打开」；Windows 请在提示窗点击「更多信息 → 仍要运行」。已安装旧版（0.2.32 及更新）的用户也可在「设置 → 关于 → 检查更新」中直接检查升级。
 
 ## 让猫跟着你动
 
 - **macOS** 首次启动后，在「系统设置 → 隐私与安全性 → 输入监控」开启 Clack Clack，按系统提示重新打开应用。macOS 12 对应入口为「系统偏好设置 → 安全性与隐私 → 隐私 → 输入监控」。
 - **打开设置** 右键点击 macOS 菜单栏或 Windows 通知区域里的猫头图标。
 - **换猫和声音** 在「通用 → 外观与动效 → 猫咪品种」里选猫。想安静地看它们对峙，可以关闭「对峙配音」。想直接换猫，可以关闭「交换动画」。
-- **共享屏幕时** 开启「隐私模式」，观众看到的是双爪轻拍，具体键位和键名会隐藏。也可以暂停键鼠同步。
+- **共享屏幕时** 建议开启「隐私模式」，观众看到的是双爪轻拍，具体键位和键名会隐藏。也可以暂停键鼠同步。
 
 键鼠事件在本机驱动动画。Clack Clack 不读取剪贴板或输入法文字，不保存按键历史，也不上传输入内容。
