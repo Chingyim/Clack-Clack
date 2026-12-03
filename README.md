@@ -21,7 +21,7 @@ Clack Clack 的桌宠创作灵感来自抖音博主「米粒」的作品《有�
 
 ## 下载与安装
 
-打开本仓库的 **Releases**，在最新版本（`v0.2.38`）的 **Assets** 中按电脑型号选择安装包。
+打开本仓库的 **Releases**，在最新版本（`v0.2.39`）的 **Assets** 中按电脑型号选择安装包。
 
 > 国内访问 GitHub 不稳定时，可用 Gitee 镜像：[gitee.com/chingyim/clack-clack](https://gitee.com/chingyim/clack-clack)（提供 macOS 与 Win10/11 安装包；Win7 离线版体积较大，请在 [GitHub Releases](https://github.com/Chingyim/Clack-Clack/releases) 下载）。
 
