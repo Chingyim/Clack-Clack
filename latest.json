@@ -1,27 +1,27 @@
 {
-  "version": "0.2.38",
-  "published": "2026-12-01",
-  "notes": "新增现实镜像、定时自动换班、单屏/双屏独立记忆位置、直播纯色背景（绿幕抠图）与 Windows 7 专用离线版；减少动态效果不再隐藏换班动画",
+  "version": "0.2.39",
+  "published": "2026-12-03",
+  "notes": "新增 Windows 原生透明显卡输出，支持快手/抖音直播伴侣与 OBS 通过「添加游戏进程」免绿幕直接透明采集；大幅优化无边框游戏与直播同开时的桌宠与游戏流畅度；优化绿幕模式防抠穿配色，并打磨「黄粽子」换班转身落座的毛色过渡细节",
   "assets": {
     "macos-arm64": {
-      "file": "Clack-Clack-0.2.38-macOS-arm64.dmg",
-      "sha256": "98609433c2114c25006dc67c030212502c4f4e44d7f844ac4515899f43d041f0",
-      "size": 3444024
+      "file": "Clack-Clack-0.2.39-macOS-arm64.dmg",
+      "sha256": "99eb2e5ae62d4a78911a785976bded3adf1e72112da013de0738891d18631758",
+      "size": 3455192
     },
     "macos-intel": {
-      "file": "Clack-Clack-0.2.38-macOS-intel.dmg",
-      "sha256": "521a3c9c6c1bb0aa99b5e9e3ff5d03fc0bbbe01381851b5c9276383c77524cce",
-      "size": 3732105
+      "file": "Clack-Clack-0.2.39-macOS-intel.dmg",
+      "sha256": "798705654809da33808c2045271931bcf888e72515985c23e57696333e3b2cd7",
+      "size": 3741137
     },
     "windows-x64": {
-      "file": "Clack-Clack-0.2.38-Windows-x64-setup.exe",
-      "sha256": "64f8cac6b1101efa76b0751c2cd8dff8bf9f0e73d996d75ceb1601dceb8da856",
-      "size": 2665484
+      "file": "Clack-Clack-0.2.39-Windows-x64-setup.exe",
+      "sha256": "3884bedb4fba6df72cbdf6c7c8fd5ffb8dbef7470d2e1e69a45f8ea8e195becc",
+      "size": 2675432
     },
     "windows7-x64": {
-      "file": "Clack-Clack-0.2.38-Windows7-x64-setup.exe",
-      "sha256": "ad82bc60f873d6291ed76968cf51cea1a6d2790e8652484095a1f187b6c1a057",
-      "size": 156672105
+      "file": "Clack-Clack-0.2.39-Windows7-x64-setup.exe",
+      "sha256": "6ad9aae9aa4102c6f66babcec42b277c30da1f70e46b5af125032ad93f73dcff",
+      "size": 156753205
     }
   }
 }
