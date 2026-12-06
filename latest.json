@@ -1,27 +1,27 @@
 {
-  "version": "0.2.40",
-  "published": "2026-12-03",
-  "notes": "新增 9 种界面语言与 9 种实体键盘布局（支持自动跟随系统输入源识别、区分美式/英式键盘）；修复 Windows 高缩放下桌宠偶发无法拖动、换猫后窗口背景变黑，以及键盘音效偶发约 1 秒延迟的问题",
+  "version": "0.2.41",
+  "published": "2026-12-06",
+  "notes": "新增奶牛猫、布偶猫、豹猫与狸花猫（共 8 只）；支持给猫改名；修复 macOS 12.0-12.2.1 启动卡住、Windows 右键菜单被覆盖",
   "assets": {
     "macos-arm64": {
-      "file": "Clack-Clack-0.2.40-macOS-arm64.dmg",
-      "sha256": "584395f7ca8bc875ea1e67bab239f3fc3680d874286c9121d11f760ac3659eb4",
-      "size": 3486035
+      "file": "Clack-Clack-0.2.41-macOS-arm64.dmg",
+      "sha256": "a5b0c013af98cd526744be6d51cdb6951f531192da3982391782084e0db53919",
+      "size": 3503641
     },
     "macos-intel": {
-      "file": "Clack-Clack-0.2.40-macOS-intel.dmg",
-      "sha256": "137df6aa19703c18ddde9cc939703718dd44167ebb1d4883eadef14778e38681",
-      "size": 3773851
+      "file": "Clack-Clack-0.2.41-macOS-intel.dmg",
+      "sha256": "f0516bcfaa75462405ad8628a7129fc4b9b455344918851a534ad93d95800ec2",
+      "size": 3805915
     },
     "windows-x64": {
-      "file": "Clack-Clack-0.2.40-Windows-x64-setup.exe",
-      "sha256": "9705ab93a015aa1a692af230b1d6ab1967dccac284733c75a79471215aebd481",
-      "size": 2705532
+      "file": "Clack-Clack-0.2.41-Windows-x64-setup.exe",
+      "sha256": "dedc89f37c45ce0535b5e69c9a5441de91d2a348d219c126c57c66ab408327b4",
+      "size": 2729576
     },
     "windows7-x64": {
-      "file": "Clack-Clack-0.2.40-Windows7-x64-setup.exe",
-      "sha256": "7ee0800c4aa945b1bfdd28e9f5400b20003b952c4f691f0e215797354b3bb157",
-      "size": 156684258
+      "file": "Clack-Clack-0.2.41-Windows7-x64-setup.exe",
+      "sha256": "0f6ff84a7732920f51e5c1aa3b3bfeae0678ebdeee141b8b229597b2e2b09209",
+      "size": 156704941
     }
   }
 }
