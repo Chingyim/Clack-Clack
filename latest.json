@@ -1,27 +1,27 @@
 {
-  "version": "0.2.41",
-  "published": "2026-12-06",
-  "notes": "新增奶牛猫、布偶猫、豹猫与狸花猫（共 8 只）；支持给猫改名；修复 macOS 12.0-12.2.1 启动卡住、Windows 右键菜单被覆盖",
+  "version": "0.2.42",
+  "published": "2026-12-07",
+  "notes": "布偶猫全视角重绘升级与毛领平滑衔接；豹猫/狸花猫鼻梁与对峙淡出鼻子优化；修复 macOS 12 误报连接未完成横幅；新增 Windows WebView2 渲染崩溃自动恢复与诊断日志",
   "assets": {
     "macos-arm64": {
-      "file": "Clack-Clack-0.2.41-macOS-arm64.dmg",
-      "sha256": "a5b0c013af98cd526744be6d51cdb6951f531192da3982391782084e0db53919",
-      "size": 3503641
+      "file": "Clack-Clack-0.2.42-macOS-arm64.dmg",
+      "sha256": "9873b5ec772cfcd18f26b9d94be2ddd90747ea471b0c809db362f386b63a3505",
+      "size": 3515103
     },
     "macos-intel": {
-      "file": "Clack-Clack-0.2.41-macOS-intel.dmg",
-      "sha256": "f0516bcfaa75462405ad8628a7129fc4b9b455344918851a534ad93d95800ec2",
-      "size": 3805915
+      "file": "Clack-Clack-0.2.42-macOS-intel.dmg",
+      "sha256": "9d75cde15aa791edb8463faa1bef2a3024042300bc7cb5ddcb889644a19411be",
+      "size": 3810291
     },
     "windows-x64": {
-      "file": "Clack-Clack-0.2.41-Windows-x64-setup.exe",
-      "sha256": "dedc89f37c45ce0535b5e69c9a5441de91d2a348d219c126c57c66ab408327b4",
-      "size": 2729576
+      "file": "Clack-Clack-0.2.42-Windows-x64-setup.exe",
+      "sha256": "f6909de08b7544e4451be859ba8b8e633ce93d70adcdf9a8ef7f7bed7651a0a5",
+      "size": 2737381
     },
     "windows7-x64": {
-      "file": "Clack-Clack-0.2.41-Windows7-x64-setup.exe",
-      "sha256": "0f6ff84a7732920f51e5c1aa3b3bfeae0678ebdeee141b8b229597b2e2b09209",
-      "size": 156704941
+      "file": "Clack-Clack-0.2.42-Windows7-x64-setup.exe",
+      "sha256": "efb02dcc57d141d9cb88ba6c1ac3579b3040c40b4a66a9481a4352b3ac4a877c",
+      "size": 156707652
     }
   }
 }
