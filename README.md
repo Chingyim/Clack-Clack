@@ -42,10 +42,10 @@ Clack Clack 的桌宠创作灵感来自抖音博主「米粒」的作品《有�
 
 | 电脑 | 下载文件 | 首次使用 |
 | --- | --- | --- |
-| Apple 芯片 Mac（M 系列，macOS 12 或更新） | 以 `macOS-arm64.dmg` 结尾 | 打开磁盘映像，把 Clack Clack 拖入「应用程序」，再从那里启动。 |
-| Intel 芯片 Mac（macOS 12 或更新） | 以 `macOS-intel.dmg` 结尾 | 打开磁盘映像，把 Clack Clack 拖入「应用程序」，再从那里启动。 |
-| Windows 10 / 11（64 位） | 以 `Windows-x64-setup.exe` 结尾 | 运行安装向导，从开始菜单启动。缺少 Microsoft Edge WebView2 时安装程序会尝试联网补齐。 |
-| Windows 7 SP1（64 位） | 以 `Windows7-x64-setup.exe` 结尾 | 独立离线安装包，已内置 WebView2 运行时与系统兼容支持，直接运行安装向导即可（约 149 MB，请在 GitHub 下载）。 |
+| Apple 芯片 Mac（M 系列，macOS 12 或更新） | 以 `macOS-arm64.dmg` 结尾 | 打开 DMG，把 Clack Clack 拖进「应用程序」，从那里启动。 |
+| Intel 芯片 Mac（macOS 12 或更新） | 以 `macOS-intel.dmg` 结尾 | 同上，选 intel 那个 DMG。 |
+| Windows 10 / 11（64 位） | 以 `Windows-x64-setup.exe` 结尾 | 运行安装向导，从开始菜单启动；缺少 WebView2 时会联网补齐。 |
+| Windows 7 SP1（64 位） | 以 `Windows7-x64-setup.exe` 结尾 | 离线包，已内置运行时，直接安装；约 149 MB，只在 GitHub 提供。 |
 
 点苹果菜单  →「关于本机」可查看 Mac 芯片类型：显示 Apple M 系列选 `macOS-arm64.dmg`，显示 Intel 处理器选 `macOS-intel.dmg`。
 
@@ -61,10 +61,16 @@ Clack Clack 的桌宠创作灵感来自抖音博主「米粒」的作品《有�
 
 键鼠事件在本机驱动动画。Clack Clack 不读取剪贴板或输入法文字，不保存按键历史，也不上传输入内容。「设置 → 关于」里的检查更新是应用唯一的网络请求：只在你点击时发起，只读取带签名的版本清单，不携带设备标识。
 
-## 开发
-
-构建、签名、测试与目录结构的说明见 [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md)。
-
 ## 使用说明
 
 本软件免费提供个人日常使用，后续计划开放自愿捐赠渠道支持项目持续维护。第三方工具依赖遵循各自许可证。
+
+## 仓库文件说明
+
+| 文件 | 用途 |
+| --- | --- |
+| `README.md` | 你现在看到的介绍页 |
+| `social-preview.png` | 仓库社交预览图（分享链接时显示的封面） |
+| `handover.gif` / `typing.gif` / `mouse.gif` | 换班、敲键盘、握鼠标的演示动图 |
+| `latest.json` / `latest.json.sig` | 应用「检查更新」读取的版本清单及其签名，**不要删除** |
+| Releases | 各版本安装包（dmg / exe） |
