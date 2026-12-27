@@ -1,27 +1,27 @@
 {
-  "version": "0.2.45",
-  "published": "2026-12-20",
-  "notes": "新增金渐层、银渐层、美短虎斑与异瞳狮子猫（全员 15 只）；新增 Game Time 游戏手柄模式（Xbox / PS5 DualSense / 八位堂 Hitbox）；内置 12/24–12/26 纯离线圣诞限定神秘彩蛋；新增可视化猫猫图鉴、HH:MM 定点换班与鼠标悬停半透明（1%–90%）；修复爱奇艺多进程全屏隐藏、Party Time 切窗拖动、Windows 手柄防卡顿、Windows 重启路径、WASAPI 默认设备切换自动重连与高 DPI 托盘图标模糊。",
+  "version": "0.2.46",
+  "published": "2026-12-28",
+  "notes": "新增5只猫（共20只）、3D音乐耳机、摸头闭眼与呼噜声、Windows空闲功耗与Win10流畅度优化",
   "assets": {
     "macos-arm64": {
-      "file": "Clack-Clack-0.2.45-macOS-arm64.dmg",
-      "sha256": "00befb07b59b6fedf506eff987873ed904e6345d045b306e506a38a8e5fb237a",
-      "size": 5261991
+      "file": "Clack-Clack-0.2.46-macOS-arm64.dmg",
+      "sha256": "dfa256571274fa5f0586fb5919b8bacad5a5b44d1067ce782c4327f1ada911fe",
+      "size": 4604768
     },
     "macos-intel": {
-      "file": "Clack-Clack-0.2.45-macOS-intel.dmg",
-      "sha256": "878d3495967e94920d64b1fbe62103f260a6dc8394ad07fc43fd063fa41c117e",
-      "size": 5441243
+      "file": "Clack-Clack-0.2.46-macOS-intel.dmg",
+      "sha256": "f3706632f1a8e992c6105c3c0a9c0b185f8bc30a21c6549f0c020581ad7e0547",
+      "size": 4912318
     },
     "windows-x64": {
-      "file": "Clack-Clack-0.2.45-Windows-x64-setup.exe",
-      "sha256": "7ce92c90302e120b878012a022db53758186ab4e0320b16e7fb824afb14ececd",
-      "size": 4495749
+      "file": "Clack-Clack-0.2.46-Windows-x64-setup.exe",
+      "sha256": "7c7bca9427c1d8fd321f6f0cc525e7cd65e888419b6dae278920247f7f01db97",
+      "size": 3818294
     },
     "windows7-x64": {
-      "file": "Clack-Clack-0.2.45-Windows7-x64-setup.exe",
-      "sha256": "74ff03cd67d5e0017b66ad7e684bc7be7ec0108483cc0b575f76d55c8eb7f7a1",
-      "size": 158468970
+      "file": "Clack-Clack-0.2.46-Windows7-x64-setup.exe",
+      "sha256": "dbbb84925a36d38c1640855e8b5d4198ff9b261ecde8c7fd3ef8cf4aaf76c10c",
+      "size": 157829794
     }
   }
 }
